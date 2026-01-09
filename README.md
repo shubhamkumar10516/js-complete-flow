@@ -1,2 +1,11 @@
 # js-complete-flow
-end to end in one go
+- end to end in one go
+- Basics
+- Operators, functions
+- conditionals
+- loops
+- ds
+- oops
+- more ds
+- advance stuffs like lexicals,closure, destrucutring, chaining, etc
+- Asynch,promise, async, callback hell, etc
